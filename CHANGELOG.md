@@ -1,9 +1,17 @@
 # knife-azure Change Log
 
-<!-- latest_release -->
+<!-- latest_release unreleased -->
+## Unreleased
+
+#### Merged Pull Requests
+- CHEF-38122: Add e2e test automation and QMetry test cycle skill [#568](https://github.com/chef/knife-azure/pull/568) ([nikhil2611](https://github.com/nikhil2611))
 <!-- latest_release -->
 
-<!-- release_rollup -->
+<!-- release_rollup since=5.0.1 -->
+### Changes not yet released to rubygems.org
+
+#### Merged Pull Requests
+- CHEF-38122: Add e2e test automation and QMetry test cycle skill [#568](https://github.com/chef/knife-azure/pull/568) ([nikhil2611](https://github.com/nikhil2611)) <!-- 5.0.1 -->
 <!-- release_rollup -->
 
 <!-- latest_stable_release -->
